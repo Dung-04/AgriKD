@@ -2,6 +2,16 @@
 
 > Official implementation of the paper **"AgriKD: Cross-Architecture Knowledge Distillation for Efficient Leaf Disease Classification"**
 
+> ## 📄 Project Report & Citation
+> Full capstone report (AIP491, 102 pages): background, methodology, experiments, results and deployment of AgriKD.
+>
+> **[➡️ Read the report (PDF)](Capstone_Report.pdf)**
+>
+> If you use this work, please cite the report: *Truong Hoang Vu, Le Minh Dung, Hoang Minh Duc. "AgriKD: Efficient Deep Learning with Knowledge Distillation for Leaf Disease Classification." Capstone Project AIP491, Da Nang, 2025–2026.*
+
+[![AgriKD capstone report](docs/images/report-cover.png)](Capstone_Report.pdf)
+
+
 ---
 
 ## Baseline Model Selection
